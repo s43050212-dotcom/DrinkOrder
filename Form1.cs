@@ -57,5 +57,24 @@ namespace WinFormsApp1
             }
         }
 
+        private void radioButton1_CheckedChanged(object sender, EventArgs e)
+        {
+            label1.Text = "總價：" + "0" + " 元"; 
+        }
+
+        private void radioButton2_CheckedChanged(object sender, EventArgs e)
+        {
+            label1.Text = "總價：" + "0" + " 元"; 
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            label1.Text = "總價：" + "0" + " 元";
+            radioButton1.Checked = false;
+            radioButton2.Checked = false;
+            checkBox1.Checked = false;
+            checkBox2.Checked = false;
+            checkBox3.Checked = false;
+        }
     }
 }
