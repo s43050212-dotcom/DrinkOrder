@@ -147,9 +147,9 @@
             // listBox1
             // 
             listBox1.FormattingEnabled = true;
-            listBox1.Location = new Point(39, 194);
+            listBox1.Location = new Point(39, 186);
             listBox1.Name = "listBox1";
-            listBox1.Size = new Size(287, 124);
+            listBox1.Size = new Size(357, 124);
             listBox1.TabIndex = 10;
             // 
             // Form1
